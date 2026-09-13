@@ -4,7 +4,7 @@ SnowLogger displays structured logs in a docked window inside the GameMaker IDE.
 
 ## Interface overview
 
-<img width="1422" height="445" alt="SnowLogger Plugin Interface" src="https://github.com/user-attachments/assets/e5237b92-22cb-45dc-91e4-5e3f20d82b80" />
+<img alt="SnowLogger Plugin Interface" src="https://github.com/user-attachments/assets/e5237b92-22cb-45dc-91e4-5e3f20d82b80" />
 
 1. Search bar and search modes
 2. Severity filters
@@ -110,7 +110,7 @@ Private transport metadata is not included.
 
 SnowLogger preferences are available under **Preferences > SnowLogger**.
 
-<img width="817" height="590" alt="SnowLogger Preferences" src="https://github.com/user-attachments/assets/4bf0226c-aa9f-4e5b-b465-42a9c56e9e49" />
+<img alt="SnowLogger Preferences" src="https://github.com/user-attachments/assets/4bf0226c-aa9f-4e5b-b465-42a9c56e9e49" />
 
 | Preference | Default | Description |
 | --- | --- | --- |
