@@ -9,7 +9,21 @@
 3. Extract the plugin archive and run the included installer.
 4. Open GameMaker and import the `.yymps` package into your project.
 
-See [Getting Started](https://github.com/sohomsahaun/SnowLogger/wiki/getting-started) to see how to set up.
+## Getting Started
+
+1. Create an instance of `oSnowLogger` at the start of the game. It is required for the logger to function. So it should be created before using the logger.
+
+2. Create an instance of `SnowLogger`. Best practice is to create a root-level global logger and use it to spawn other loggers.
+```gml
+// Initialization script
+#macro LOGGER global.__logger
+LOGGER = new SnowLogger();
+```
+
+3. Use the logger!
+```gml
+LOGGER.info("Hello!", {foo: "bar"});
+```
 
 ## Issues
 
