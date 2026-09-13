@@ -1,4 +1,4 @@
 * [Home](https://github.com/sohomsahaun/SnowLogger/wiki)
 * [SnowLogger.gml Reference](https://github.com/sohomsahaun/SnowLogger/wiki/SnowLogger.gml-Reference)
-* [SnowLogger Plugin](https://github.com/sohomsahaun/SnowLogger/wiki/SnowLogger-Plugin)
+* [Plugin Interface](https://github.com/sohomsahaun/SnowLogger/wiki/Plugin-Interface)
 * [Config](https://github.com/sohomsahaun/SnowLogger/wiki/config)
