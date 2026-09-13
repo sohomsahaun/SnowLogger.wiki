@@ -1,4 +1,4 @@
-# SnowLogger API Reference
+# SnowLogger.gml Reference
 
 The `SnowLogger` constructor creates a named structured logger.
 
