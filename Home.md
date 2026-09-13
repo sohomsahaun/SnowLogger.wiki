@@ -8,9 +8,8 @@
 2. Close GameMaker before installing the plugin.
 3. Extract the plugin archive and run the included installer.
 4. Open GameMaker and import the `.yymps` package into your project.
-5. Create one instance of `oSnowLogger` before using the logger.
 
-The client port must match the listener port configured under **Preferences > SnowLogger**. The default port is `9124`.
+See [Getting Started](https://github.com/sohomsahaun/SnowLogger/wiki/getting-started) to see how to set up.
 
 ## Issues
 
